@@ -1,0 +1,61 @@
+data,version,group,value,n,coverage
+STEAD test,one width,magnitude,2.5-3,2072,0.974324
+STEAD test,one width,magnitude,3-3.5,1305,0.964751
+STEAD test,one width,magnitude,3.5-4,897,0.915942
+STEAD test,one width,magnitude,4-4.5,435,0.823448
+STEAD test,one width,magnitude,4.5-5,125,0.7648
+STEAD test,one width,magnitude,5+,19,0.273684
+STEAD test,one width,scale,mb,1136,0.903345
+STEAD test,one width,scale,ml,3717,0.950282
+STEAD test,margins by scale,magnitude,2.5-3,2072,0.918919
+STEAD test,margins by scale,magnitude,3-3.5,1305,0.932874
+STEAD test,margins by scale,magnitude,3.5-4,897,0.955853
+STEAD test,margins by scale,magnitude,4-4.5,435,0.87908
+STEAD test,margins by scale,magnitude,4.5-5,125,0.7456
+STEAD test,margins by scale,magnitude,5+,19,0.357895
+STEAD test,margins by scale,scale,mb,1136,0.892077
+STEAD test,margins by scale,scale,ml,3717,0.927576
+STEAD test,one width without IU.SNZO,magnitude,2.5-3,2072,0.945174
+STEAD test,one width without IU.SNZO,magnitude,3-3.5,1305,0.898697
+STEAD test,one width without IU.SNZO,magnitude,3.5-4,897,0.829431
+STEAD test,one width without IU.SNZO,magnitude,4-4.5,435,0.704828
+STEAD test,one width without IU.SNZO,magnitude,4.5-5,125,0.624
+STEAD test,one width without IU.SNZO,magnitude,5+,19,0.178947
+STEAD test,one width without IU.SNZO,scale,mb,1136,0.798768
+STEAD test,one width without IU.SNZO,scale,ml,3717,0.902825
+QZ mb,one width,magnitude,3-3.5,14,1.0
+QZ mb,one width,magnitude,3.5-4,45,1.0
+QZ mb,one width,magnitude,4-4.5,97,0.979381
+QZ mb,one width,magnitude,4.5-5,50,0.716
+QZ mb,one width,magnitude,5+,8,0.625
+QZ mb,one width,scale,mb,214,0.91028
+QZ mb,margins by scale,magnitude,3-3.5,14,1.0
+QZ mb,margins by scale,magnitude,3.5-4,45,1.0
+QZ mb,margins by scale,magnitude,4-4.5,97,0.956701
+QZ mb,margins by scale,magnitude,4.5-5,50,0.648
+QZ mb,margins by scale,magnitude,5+,8,0.55
+QZ mb,margins by scale,scale,mb,214,0.881308
+QZ mb,one width without IU.SNZO,magnitude,3-3.5,14,0.985714
+QZ mb,one width without IU.SNZO,magnitude,3.5-4,45,1.0
+QZ mb,one width without IU.SNZO,magnitude,4-4.5,97,0.849485
+QZ mb,one width without IU.SNZO,magnitude,4.5-5,50,0.448
+QZ mb,one width without IU.SNZO,magnitude,5+,8,0.45
+QZ mb,one width without IU.SNZO,scale,mb,214,0.781308
+QZ mb from 2025,"no correction, STEAD width",magnitude,3-3.5,4,1.0
+QZ mb from 2025,"no correction, STEAD width",magnitude,3.5-4,26,1.0
+QZ mb from 2025,"no correction, STEAD width",magnitude,4-4.5,34,1.0
+QZ mb from 2025,"no correction, STEAD width",magnitude,4.5-5,22,0.736364
+QZ mb from 2025,"no correction, STEAD width",magnitude,5+,3,0.8
+QZ mb from 2025,"no correction, STEAD width",scale,mb,89,0.92809
+QZ mb from 2025,"offset, STEAD width",magnitude,3-3.5,4,1.0
+QZ mb from 2025,"offset, STEAD width",magnitude,3.5-4,26,0.953846
+QZ mb from 2025,"offset, STEAD width",magnitude,4-4.5,34,0.988235
+QZ mb from 2025,"offset, STEAD width",magnitude,4.5-5,22,1.0
+QZ mb from 2025,"offset, STEAD width",magnitude,5+,3,1.0
+QZ mb from 2025,"offset, STEAD width",scale,mb,89,0.982022
+QZ mb from 2025,"offset, QZ width",magnitude,3-3.5,4,0.4
+QZ mb from 2025,"offset, QZ width",magnitude,3.5-4,26,0.776923
+QZ mb from 2025,"offset, QZ width",magnitude,4-4.5,34,0.970588
+QZ mb from 2025,"offset, QZ width",magnitude,4.5-5,22,0.990909
+QZ mb from 2025,"offset, QZ width",magnitude,5+,3,1.0
+QZ mb from 2025,"offset, QZ width",scale,mb,89,0.894382
