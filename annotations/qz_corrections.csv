@@ -1,0 +1,7 @@
+record,seconds_after_predicted_p,reason
+20221121_0000227_SHLS,1.76,automatic pick was on weak low-frequency noise before P
+20250420_0000011_SHLS,0.23,automatic pick was on a short burst 8 s before P
+20221006_0000123_SHLS,-0.31,weak first arrival 0.6 s before the automatic pick
+20221126_0000233_TLG,0.19,weak first arrival 1.3 s before the automatic pick
+20260121_0000508_SHLS,-0.41,weak first arrival 0.8 s before the automatic pick
+20261216_0000351_SHLS,-1.06,weak first arrival 2.6 s before the automatic pick

@@ -1,0 +1,484 @@
+record,outcome,source,seconds_after_predicted_p,snr_db
+20220812_0000222_TLG,picked,automatic,5.62,46.6
+20220901_0000241_SHLS,no complete record,,,
+20220906_0000159_SHLS,no complete record,,,
+20220913_0000159_SHLS,no complete record,,,
+20220913_0000159_TLG,picked,automatic,0.95,40.0
+20220916_0000036_SHLS,no complete record,,,
+20220916_0000077_SHLS,no complete record,,,
+20220917_0000041_SHLS,no complete record,,,
+20220917_0000172_SHLS,no complete record,,,
+20220920_0000086_SHLS,no complete record,,,
+20220920_0000086_TLG,picked,automatic,1.41,20.1
+20220926_0000005_SHLS,no complete record,,,
+20220927_0000195_SHLS,no complete record,,,
+20220927_0000241_SHLS,no complete record,,,
+20220930_0000083_SHLS,no complete record,,,
+20220930_0000083_TLG,no complete record,,,
+20221006_0000069_TLG,picked,automatic,0.64,45.9
+20221006_0000123_SHLS,picked,corrected,-0.31,26.8
+20221011_0000004_SHLS,picked,automatic,-0.66,43.4
+20221011_0000011_SHLS,picked,automatic,2.46,38.9
+20221011_0000014_SHLS,picked,automatic,1.85,38.5
+20221013_0000251_SHLS,picked,automatic,-2.11,31.1
+20221013_0000072_SHLS,picked,automatic,-0.06,40.6
+20221013_0000076_SHLS,picked,automatic,-0.27,40.1
+20221014_0000058_SHLS,picked,automatic,-0.24,37.3
+20221014_0000248_SHLS,picked,automatic,1.61,18.4
+20221014_0000113_SHLS,picked,automatic,-0.16,27.9
+20221015_0000242_SHLS,picked,automatic,0.58,21.4
+20221021_0000104_SHLS,picked,automatic,-0.04,30.6
+20221022_0000235_JBGS,no complete record,,,
+20221027_0000234_SHLS,weak signal,automatic,-7.66,9.2
+20221029_0000157_SHLS,picked,automatic,-0.2,49.9
+20221030_0000177_JBGS,no complete record,,,
+20221102_0000133_ZSN,picked,automatic,0.94,44.9
+20221104_0000065_SHLS,picked,automatic,-0.85,21.8
+20221105_0000005_JBGS,no complete record,,,
+20221105_0000005_ZHTS,no complete record,,,
+20221114_0000261_ZHTS,no complete record,,,
+20221114_0000070_SHLS,picked,automatic,4.99,26.8
+20221114_0000070_TLG,picked,automatic,-2.2,33.9
+20221120_0000028_SHLS,picked,automatic,-1.95,61.7
+20221121_0000226_SHLS,picked,automatic,-0.52,52.5
+20221121_0000226_TLG,picked,automatic,-1.22,18.0
+20221121_0000247_SHLS,picked,automatic,-2.04,39.5
+20221121_0000247_TLG,no arrival found,,,
+20221121_0000227_SHLS,picked,corrected,1.76,28.5
+20221121_0000227_TLG,picked,automatic,-2.22,10.7
+20221122_0000019_SHLS,picked,automatic,-0.69,43.0
+20221122_0000028_TLG,picked,automatic,-1.1,37.1
+20221122_0000036_SHLS,picked,automatic,-1.14,49.0
+20221126_0000134_ZHTS,no complete record,,,
+20221126_0000232_JBGS,no complete record,,,
+20221126_0000233_SHLS,picked,automatic,0.76,33.7
+20221126_0000233_TLG,weak signal,corrected,0.19,8.6
+20221130_0000052_TLG,picked,automatic,-0.28,47.7
+20221201_0000182_ZSN,picked,automatic,-3.2,37.5
+20221208_0000217_JBGS,no complete record,,,
+20221211_0000202_JBGS,no complete record,,,
+20221223_0000193_TLG,picked,automatic,0.81,31.2
+20221225_0000215_SHLS,picked,automatic,0.92,41.8
+20221228_0000124_SHLS,picked,automatic,1.25,76.8
+20221228_0000137_SHLS,picked,automatic,-0.42,33.8
+20221228_0000141_SHLS,picked,automatic,-0.75,46.9
+20230103_0000029_SHLS,picked,automatic,-3.04,43.1
+20230108_0000194_SHLS,picked,automatic,0.91,27.7
+20230109_0000213_TLG,picked,automatic,-5.62,49.3
+20230113_0000079_SHLS,picked,automatic,0.12,52.6
+20230114_0000157_SHLS,picked,automatic,1.74,36.4
+20230116_0000220_SHLS,picked,automatic,0.55,39.9
+20230116_0000220_TLG,picked,automatic,-0.45,33.1
+20230117_0000082_SHLS,picked,automatic,0.95,40.5
+20230117_0000082_TLG,picked,automatic,-0.25,40.3
+20230122_0000228_TLG,picked,automatic,1.69,25.1
+20230122_0000158_SHLS,picked,automatic,0.4,44.5
+20230126_0000213_SHLS,picked,automatic,-0.85,48.8
+20230127_0000002_TLG,picked,automatic,1.21,61.3
+20230204_0000106_SHLS,picked,automatic,-0.19,51.3
+20230206_0000371_JBGS,no complete record,,,
+20230207_0000497_JBGS,picked,automatic,-1.3,15.5
+20230210_0000212_ZSN,picked,automatic,-2.01,27.9
+20230211_0000435_TLG,picked,automatic,-0.22,17.8
+20230211_0000437_TLG,picked,automatic,-0.6,20.8
+20230226_0000214_SHLS,picked,automatic,-0.75,82.6
+20230226_0000235_SHLS,picked,automatic,-0.8,72.0
+20230227_0000027_SHLS,picked,automatic,0.06,41.6
+20230228_0000315_TLG,picked,automatic,-0.72,38.6
+20230301_0000286_JBGS,picked,automatic,1.35,21.6
+20230305_0000321_JBGS,picked,automatic,-5.77,10.1
+20230311_0000372_SHLS,picked,automatic,-2.24,27.8
+20230312_0000233_ZHTS,picked,automatic,1.41,21.4
+20230317_0000111_TLG,picked,automatic,0.62,42.9
+20230318_0000170_ZHTS,picked,automatic,2.51,17.6
+20230320_0000255_SHLS,picked,automatic,-0.22,53.0
+20230320_0000262_ZHTS,picked,automatic,2.22,19.2
+20230323_0000043_ZHTS,picked,automatic,3.98,28.3
+20230325_0000300_TLG,picked,automatic,-4.99,14.8
+20230402_0000114_TLG,picked,automatic,0.68,37.0
+20230404_0000254_SHLS,picked,automatic,-0.07,50.8
+20230405_0000168_TLG,picked,automatic,-2.19,36.7
+20230410_0000092_SHLS,picked,automatic,-1.41,24.7
+20230411_0000124_TLG,picked,automatic,1.04,56.0
+20230411_0000214_SHLS,picked,automatic,-0.28,51.4
+20230411_0000214_TLG,picked,automatic,-0.81,41.9
+20230502_0000045_JBGS,picked,automatic,-1.05,39.7
+20230511_0000129_ZHTS,picked,automatic,5.61,15.2
+20230516_0000179_SHLS,picked,automatic,0.5,65.1
+20230519_0000368_SHLS,picked,automatic,-0.85,27.0
+20230530_0000209_SHLS,picked,automatic,1.08,32.8
+20230601_0000030_JBGS,picked,automatic,-0.32,40.0
+20230613_0000183_SHLS,picked,automatic,1.3,55.8
+20230617_0000269_SHLS,no complete record,,,
+20230702_0000055_SHLS,picked,automatic,0.23,30.9
+20230704_0000122_SHLS,picked,automatic,4.39,14.2
+20230704_0000122_TLG,picked,automatic,-2.13,36.7
+20230710_0000269_SHLS,picked,automatic,-0.58,31.5
+20230721_0000215_SHLS,picked,automatic,1.35,17.7
+20230726_0000255_ZHTS,no arrival found,,,
+20230729_0000252_JBGS,picked,automatic,1.07,24.1
+20230730_0000268_JBGS,picked,automatic,-3.36,34.7
+20230731_0000218_SHLS,picked,automatic,0.75,36.3
+20230801_0000012_SHLS,picked,automatic,1.03,34.0
+20230801_0000012_TLG,picked,automatic,0.82,12.5
+20230804_0000254_JBGS,picked,automatic,-2.36,22.4
+20230806_0000135_TLG,picked,automatic,-0.1,30.6
+20230808_0000220_JBGS,picked,automatic,1.53,14.5
+20230814_0000119_SHLS,picked,automatic,0.71,24.7
+20230814_0000119_TLG,picked,automatic,-0.87,19.7
+20230815_0000246_SHLS,picked,automatic,-0.01,26.3
+20230815_0000246_TLG,picked,automatic,-3.09,29.1
+20230820_0000267_SHLS,picked,automatic,0.13,60.5
+20230826_0000238_JBGS,picked,automatic,2.29,13.9
+20230828_0000093_SHLS,picked,automatic,-0.85,39.8
+20230830_0000245_JBGS,picked,automatic,1.85,13.2
+20230901_0000289_TLG,picked,automatic,-1.96,21.8
+20230902_0000041_SHLS,picked,automatic,-1.22,27.6
+20230902_0000041_TLG,picked,automatic,-1.33,32.5
+20230919_0000056_SHLS,picked,automatic,-0.59,36.0
+20230919_0000056_TLG,picked,automatic,0.95,51.8
+20230925_0000056_SHLS,picked,automatic,-1.19,43.7
+20230930_0000138_SHLS,picked,automatic,-1.17,33.7
+20230930_0000204_TLG,picked,automatic,-0.65,68.1
+20231005_0000224_SHLS,picked,automatic,-2.06,45.4
+20231005_0000224_TLG,picked,automatic,1.14,30.9
+20231006_0000309_TLG,picked,automatic,0.87,25.6
+20231011_0000250_SHLS,picked,automatic,-0.93,52.0
+20231013_0000187_JBGS,picked,automatic,-3.89,32.8
+20231014_0000267_JBGS,picked,automatic,-0.62,20.4
+20231016_0000084_SHLS,picked,automatic,0.53,15.7
+20231016_0000084_TLG,picked,automatic,1.93,49.1
+20231017_0000083_SHLS,picked,automatic,0.26,37.2
+20231019_0000246_TLG,picked,automatic,-0.74,18.1
+20231020_0000073_TLG,picked,automatic,1.69,43.7
+20231021_0000239_TLG,picked,automatic,0.33,30.0
+20231026_0000298_JBGS,picked,automatic,1.59,44.1
+20231104_0000252_SHLS,picked,automatic,1.5,40.4
+20231115_0000129_SHLS,picked,automatic,-0.23,48.0
+20231117_0000287_TLG,no arrival found,,,
+20231117_0000279_ZSN,picked,automatic,1.84,23.8
+20231117_0000288_JBGS,picked,automatic,0.75,18.4
+20231121_0000120_TLG,picked,automatic,0.62,30.1
+20231127_0000340_TLG,picked,automatic,-0.2,35.6
+20231202_0000398_TLG,picked,automatic,-0.87,30.2
+20231214_0000142_SHLS,picked,automatic,1.1,54.3
+20231214_0000142_TLG,picked,automatic,-1.44,34.3
+20231219_0000291_SHLS,no arrival found,,,
+20231219_0000291_TLG,no arrival found,,,
+20231219_0000293_JBGS,picked,automatic,-0.27,35.3
+20231222_0000161_TLG,picked,automatic,-1.62,33.0
+20231228_0000328_JBGS,picked,automatic,0.74,24.7
+20240104_0000335_TLG,picked,automatic,-1.42,22.3
+20240105_0000353_JBGS,picked,automatic,4.06,25.9
+20240107_0000051_SHLS,picked,automatic,0.14,41.0
+20240107_0000051_TLG,picked,automatic,-1.18,68.0
+20240113_0000208_SHLS,picked,automatic,2.01,33.1
+20240121_0000284_SHLS,picked,automatic,0.51,25.6
+20240122_0000029_SHLS,picked,automatic,0.6,66.7
+20240122_0000149_TLG,too far from prediction,automatic,-11.92,23.3
+20240123_0000009_SHLS,no arrival found,,,
+20240123_0000009_TLG,picked,automatic,-6.43,20.2
+20240123_0000190_SHLS,picked,automatic,1.59,20.6
+20240123_0000190_TLG,too far from prediction,automatic,-11.58,36.7
+20240124_0000339_TLG,picked,automatic,-2.48,11.7
+20240124_0000039_SHLS,picked,automatic,2.07,20.8
+20240124_0000039_TLG,picked,automatic,2.34,38.6
+20240125_0000366_JBGS,picked,automatic,6.98,21.3
+20240127_0000340_SHLS,picked,automatic,-0.2,52.0
+20240128_0000301_SHLS,picked,automatic,1.07,37.3
+20240128_0000271_SHLS,picked,automatic,-2.25,23.4
+20240128_0000271_TLG,picked,automatic,-3.88,30.3
+20240209_0000434_ZHTS,no arrival found,,,
+20240210_0000111_USHN,picked,automatic,-0.65,42.5
+20240214_0000284_JBGS,picked,automatic,0.88,12.0
+20240214_0000284_ZHTS,no arrival found,,,
+20240216_0000371_ZHTS,no arrival found,,,
+20240222_0000237_TLG,picked,automatic,7.48,37.2
+20240225_0000294_JBGS,picked,automatic,5.7,13.9
+20240301_0000400_ZHTS,no arrival found,,,
+20240304_0000058_SHLS,picked,automatic,0.64,40.6
+20240304_0000079_TLG,picked,automatic,0.91,70.9
+20240305_0000102_JBGS,picked,automatic,0.23,51.8
+20240306_0000349_JBGS,weak signal,automatic,-1.45,6.1
+20240306_0000349_ZHTS,no arrival found,,,
+20240311_0000309_SHLS,picked,automatic,-0.19,16.4
+20240311_0000309_TLG,picked,automatic,-0.87,27.2
+20240402_0000046_SHLS,picked,automatic,-0.05,21.5
+20240402_0000046_TLG,picked,automatic,0.36,35.1
+20240402_0000190_SHLS,picked,automatic,-0.84,31.2
+20240403_0000295_JBGS,picked,automatic,-0.6,34.0
+20240405_0000341_ZHTS,picked,automatic,0.38,10.1
+20240406_0000327_SHLS,picked,automatic,0.23,28.4
+20240410_0000311_JBGS,picked,automatic,0.02,21.8
+20240418_0000003_TLG,picked,automatic,0.06,33.0
+20240420_0000323_SHLS,picked,automatic,0.0,16.8
+20240420_0000323_TLG,picked,automatic,-1.28,19.6
+20240421_0000309_SHLS,weak signal,automatic,4.81,5.7
+20240421_0000309_TLG,picked,automatic,-0.12,44.6
+20240421_0000311_SHLS,picked,automatic,-0.47,51.5
+20240428_0000345_SHLS,picked,automatic,-0.41,18.6
+20240505_0000381_JBGS,picked,automatic,1.57,37.7
+20240506_0000042_SHLS,picked,automatic,0.23,68.4
+20240506_0000042_TLG,picked,automatic,0.55,43.3
+20240511_0000295_TLG,picked,automatic,-0.07,17.2
+20240513_0000102_JBGS,picked,automatic,-0.79,34.1
+20240519_0000341_SHLS,picked,automatic,1.15,45.8
+20240527_0000074_USHN,picked,automatic,-1.03,35.8
+20240531_0000057_TLG,picked,automatic,0.13,46.0
+20240607_0000035_SHLS,picked,automatic,-1.59,26.8
+20240613_0000164_TLG,picked,automatic,0.72,44.9
+20240614_0000076_ZHTS,no arrival found,,,
+20240615_0000131_TLG,picked,automatic,-0.01,31.7
+20240616_0000030_SHLS,picked,automatic,0.12,40.1
+20240619_0000119_JBGS,picked,automatic,0.37,54.4
+20240621_0000070_SHLS,picked,automatic,0.24,41.7
+20240628_0000096_TLG,picked,automatic,1.44,27.9
+20240628_0000121_TLG,weak signal,automatic,2.32,9.9
+20240628_0000153_SHLS,picked,automatic,-0.14,41.6
+20240711_0000323_ZHTS,weak signal,automatic,7.47,6.8
+20240714_0000245_JBGS,picked,automatic,2.05,14.8
+20240714_0000214_ZSN,picked,automatic,-0.41,27.7
+20240717_0000286_SHLS,picked,automatic,0.71,28.3
+20240721_0000288_SHLS,picked,automatic,-0.13,38.2
+20240721_0000288_TLG,picked,automatic,-0.95,10.6
+20240727_0000118_SHLS,picked,automatic,0.93,38.6
+20240729_0000291_SHLS,picked,automatic,-2.38,40.1
+20240802_0000206_ZSN,no complete record,,,
+20240805_0000313_TLG,picked,automatic,-0.57,16.0
+20240807_0000445_JBGS,picked,automatic,-0.22,34.4
+20240810_0000040_JBGS,picked,automatic,-0.25,33.5
+20240810_0000229_JBGS,picked,automatic,-0.47,10.5
+20240829_0000262_SHLS,picked,automatic,3.17,32.3
+20240829_0000263_SHLS,picked,automatic,1.4,33.4
+20240829_0000265_TLG,picked,automatic,-0.16,28.1
+20240829_0000266_SHLS,picked,automatic,-1.04,43.7
+20240904_0000132_SHLS,picked,automatic,0.37,25.2
+20240904_0000132_TLG,picked,automatic,0.9,27.6
+20240922_0000288_SHLS,too far from prediction,automatic,-10.24,15.6
+20240922_0000288_TLG,weak signal,automatic,1.29,1.5
+20240930_0000239_SHLS,picked,automatic,0.94,44.4
+20241004_0000267_JBGS,no arrival found,,,
+20241007_0000266_SHLS,picked,automatic,6.05,27.6
+20241018_0000223_JBGS,picked,automatic,1.76,27.4
+20241018_0000223_ZHTS,picked,automatic,-3.28,19.0
+20241021_0000264_TLG,picked,automatic,1.45,20.6
+20241029_0000282_SHLS,picked,automatic,0.26,36.9
+20241029_0000282_TLG,picked,automatic,-0.12,50.7
+20241102_0000070_SHLS,weak signal,automatic,-8.57,3.7
+20241109_0000303_JBGS,picked,automatic,1.34,26.3
+20241112_0000293_ZHTS,no arrival found,,,
+20241119_0000289_ZHTS,picked,automatic,2.45,43.2
+20241123_0000088_SHLS,picked,automatic,-1.59,39.6
+20241123_0000301_SHLS,picked,automatic,0.63,35.0
+20241125_0000205_SHLS,picked,automatic,0.03,78.4
+20241125_0000291_ZHTS,no arrival found,,,
+20241126_0000325_ZHTS,no arrival found,,,
+20241128_0000062_SHLS,picked,automatic,-0.1,30.0
+20241204_0000218_TLG,picked,automatic,-1.93,31.1
+20241213_0000314_SHLS,picked,automatic,1.22,24.2
+20241215_0000263_TLG,picked,automatic,0.78,47.5
+20241218_0000189_SHLS,picked,automatic,-0.13,60.4
+20241231_0000323_TLG,picked,automatic,-1.0,17.7
+20241231_0000324_SHLS,picked,automatic,0.45,48.3
+20250102_0000067_SHLS,picked,automatic,-1.15,42.8
+20250102_0000140_SHLS,picked,automatic,-0.84,48.8
+20250102_0000140_TLG,picked,automatic,0.56,57.5
+20250111_0000171_SHLS,picked,automatic,1.87,23.1
+20250111_0000171_TLG,picked,automatic,-0.93,49.0
+20250115_0000300_SHLS,picked,automatic,5.58,21.5
+20250116_0000304_TLG,picked,automatic,-3.63,40.8
+20250117_0000320_SHLS,picked,automatic,-2.72,52.7
+20250117_0000320_TLG,picked,automatic,-6.43,38.0
+20250203_0000502_SHLS,picked,automatic,-0.28,41.5
+20250215_0000240_TLG,picked,automatic,0.06,35.9
+20250301_0000276_TLG,picked,automatic,-0.83,46.6
+20250301_0000281_SHLS,picked,automatic,-1.07,39.5
+20250303_0000274_TLG,picked,automatic,-1.25,42.8
+20250308_0000034_ZSN,picked,automatic,1.5,36.4
+20250308_0000309_SHLS,picked,automatic,0.13,50.1
+20250308_0000309_TLG,picked,automatic,-1.3,26.9
+20250309_0000320_ZHTS,no arrival found,,,
+20250310_0000300_SHLS,picked,automatic,-0.17,45.6
+20250312_0000011_JBGS,picked,automatic,0.64,31.4
+20250312_0000011_ZHTS,picked,automatic,0.54,26.7
+20250314_0000319_TLG,picked,automatic,-0.84,36.1
+20250315_0000289_TLG,picked,automatic,-2.3,31.9
+20250324_0000301_SHLS,weak signal,automatic,-5.87,4.0
+20250324_0000301_TLG,picked,automatic,-0.13,27.6
+20250328_0000057_JBGS,picked,automatic,0.02,16.1
+20250329_0000314_ZHTS,weak signal,automatic,0.59,8.7
+20250331_0000287_TLG,picked,automatic,-1.34,39.1
+20250403_0000326_SHLS,picked,automatic,0.03,46.3
+20250403_0000327_SHLS,picked,automatic,0.78,41.9
+20250405_0000331_SHLS,picked,automatic,0.78,21.2
+20250411_0000294_SHLS,picked,automatic,0.17,32.0
+20250412_0000310_SHLS,picked,automatic,1.06,34.6
+20250420_0000011_SHLS,picked,corrected,0.23,45.0
+20250420_0000194_SHLS,picked,automatic,-0.75,39.6
+20250425_0000197_TLG,no complete record,,,
+20250501_0000360_SHLS,picked,automatic,0.72,55.7
+20250501_0000360_TLG,picked,automatic,0.36,34.8
+20250510_0000153_TLG,picked,automatic,-0.85,30.1
+20250516_0000003_SHLS,picked,automatic,-0.09,41.4
+20250519_0000325_SHLS,too far from prediction,automatic,-10.36,7.6
+20250521_0000311_SHLS,picked,automatic,-0.43,26.5
+20250521_0000311_TLG,picked,automatic,-1.0,21.8
+20250525_0000278_JBGS,picked,automatic,0.55,30.6
+20250527_0000313_SHLS,picked,automatic,1.52,39.1
+20250531_0000088_SHLS,picked,automatic,-1.13,40.8
+20250609_0000343_ZHTS,no arrival found,,,
+20250611_0000047_SHLS,picked,automatic,-0.18,36.3
+20250613_0000310_ZHTS,no arrival found,,,
+20250620_0000267_ZHTS,no arrival found,,,
+20250623_0000258_ZHTS,weak signal,automatic,4.1,4.5
+20250629_0000043_SHLS,picked,automatic,-0.46,40.6
+20250710_0000139_TLG,picked,automatic,-0.42,23.1
+20250716_0000014_JBGS,picked,automatic,1.28,39.9
+20250718_0000147_SHLS,picked,automatic,-0.48,37.6
+20250719_0000294_SHLS,picked,automatic,0.67,36.3
+20250719_0000294_TLG,picked,automatic,0.25,31.9
+20250723_0000326_ZHTS,picked,automatic,-0.13,10.4
+20250723_0000116_USHN,picked,automatic,1.07,76.6
+20250802_0000358_JBGS,picked,automatic,-0.23,23.1
+20250807_0000290_ZHTS,picked,automatic,-1.81,11.6
+20250810_0000484_SHLS,picked,automatic,1.07,32.2
+20250810_0000484_TLG,too far from prediction,automatic,-12.44,20.7
+20250826_0000470_SHLS,picked,automatic,-0.91,39.0
+20250827_0000476_SHLS,picked,automatic,0.65,34.7
+20250828_0000095_USHN,picked,automatic,3.23,14.1
+20250828_0000095_ZSN,picked,automatic,-5.55,38.4
+20250907_0000476_SHLS,picked,automatic,0.33,33.6
+20250914_0000353_ZHTS,no arrival found,,,
+20250916_0000362_SHLS,picked,automatic,-0.67,15.3
+20250916_0000362_TLG,picked,automatic,0.93,26.8
+20250916_0000364_TLG,picked,automatic,5.58,44.2
+20250917_0000075_SHLS,picked,automatic,0.42,36.6
+20250918_0000414_JBGS,picked,automatic,0.58,21.0
+20250919_0000180_JBGS,picked,automatic,0.71,24.2
+20250919_0000381_JBGS,picked,automatic,1.77,10.3
+20250919_0000372_SHLS,picked,automatic,-2.64,51.1
+20250921_0000404_TLG,picked,automatic,0.24,27.5
+20250927_0000277_SHLS,picked,automatic,-0.83,20.3
+20250930_0000170_ZHTS,no arrival found,,,
+20251001_0000470_SHLS,picked,automatic,0.8,26.0
+20251002_0000202_JBGS,picked,automatic,0.95,27.9
+20251002_0000031_TLG,picked,automatic,0.51,30.3
+20251004_0000210_SHLS,picked,automatic,0.0,37.9
+20251005_0000271_JBGS,picked,automatic,1.32,59.2
+20251022_0000337_SHLS,picked,automatic,1.49,38.4
+20251023_0000080_TLG,picked,automatic,0.08,49.3
+20251027_0000134_SHLS,picked,automatic,-0.34,28.6
+20251029_0000225_SHLS,picked,automatic,-0.68,44.4
+20251031_0000591_TLG,picked,automatic,2.24,23.9
+20251105_0000148_ZHTS,picked,automatic,2.22,26.7
+20251111_0000437_JBGS,picked,automatic,1.18,30.5
+20251111_0000637_SHLS,picked,automatic,0.99,46.9
+20251119_0000443_ZHTS,picked,automatic,-0.02,15.6
+20251123_0000190_SHLS,picked,automatic,2.3,46.1
+20251123_0000190_TLG,picked,automatic,2.43,30.8
+20251202_0000393_JBGS,picked,automatic,1.36,40.1
+20251204_0000376_TLG,picked,automatic,1.61,30.3
+20251205_0000295_JBGS,picked,automatic,1.68,58.3
+20251206_0000445_JBGS,picked,automatic,-0.29,15.7
+20251207_0000503_JBGS,picked,automatic,-0.93,32.1
+20251208_0000305_ZHTS,picked,automatic,2.32,15.9
+20251209_0000422_SHLS,picked,automatic,1.09,41.0
+20251216_0000494_SHLS,picked,automatic,-2.31,40.6
+20260105_0000090_BTLS,picked,automatic,1.46,30.1
+20260105_0000090_TLG,picked,automatic,1.4,27.6
+20260109_0000372_SHLS,picked,automatic,0.92,32.2
+20260112_0000108_TLG,picked,automatic,1.22,52.8
+20260117_0000312_ZHTS,weak signal,automatic,-9.65,6.2
+20260121_0000508_SHLS,picked,corrected,-0.41,24.2
+20260205_0000128_SHLS,weak signal,automatic,-9.3,7.6
+20260209_0000425_SHLS,picked,automatic,-1.09,25.5
+20260212_0000340_SHLS,picked,automatic,0.23,30.9
+20260214_0000190_SHLS,picked,automatic,-0.55,29.4
+20260217_0000153_SHLS,picked,automatic,1.34,33.8
+20260217_0000153_TLG,picked,automatic,0.33,75.2
+20260219_0000139_SHLS,picked,automatic,-0.82,64.6
+20260219_0000408_SHLS,picked,automatic,0.16,17.4
+20260225_0000379_SHLS,picked,automatic,0.82,30.2
+20260301_0000398_SHLS,picked,automatic,-1.93,44.6
+20260322_0000406_ZHTS,no arrival found,,,
+20260326_0000336_SHLS,picked,automatic,0.53,48.8
+20260331_0000103_SHLS,picked,automatic,-1.2,31.8
+20260331_0000146_SHLS,picked,automatic,-3.45,33.7
+20260404_0000178_SHLS,picked,automatic,0.56,29.3
+20260408_0000346_BTLS,picked,automatic,2.01,30.4
+20260408_0000346_TLG,picked,automatic,0.09,48.5
+20260415_0000440_SHLS,picked,automatic,2.32,14.8
+20260501_0000382_ZHTS,no arrival found,,,
+20260510_0000334_TLG,picked,automatic,1.5,32.7
+20260511_0000424_SHLS,picked,automatic,-0.33,28.6
+20260527_0000430_SHLS,picked,automatic,-0.87,15.3
+20260601_0000103_SHLS,picked,automatic,1.29,33.0
+20260604_0000238_SHLS,picked,automatic,-0.21,62.4
+20260608_0000549_SHLS,picked,automatic,4.97,41.7
+20260608_0000549_TLG,picked,automatic,3.05,34.2
+20260609_0000532_SHLS,picked,automatic,1.27,44.8
+20260609_0000533_SHLS,picked,automatic,0.02,39.2
+20260609_0000535_ZHTS,no arrival found,,,
+20260609_0000536_SHLS,picked,automatic,-1.69,61.1
+20260615_0000277_SHLS,picked,automatic,1.06,17.0
+20260621_0000278_SHLS,picked,automatic,1.17,68.8
+20260628_0000395_SHLS,picked,automatic,0.04,58.3
+20260628_0000395_TLG,picked,automatic,-0.82,16.1
+20260629_0000166_SHLS,picked,automatic,1.65,45.7
+20260703_0000363_JBGS,picked,automatic,0.19,45.5
+20260705_0000016_TLG,picked,automatic,2.75,27.8
+20260709_0000280_JBGS,picked,automatic,2.13,72.4
+20260711_0000239_SHLS,picked,automatic,2.5,54.1
+20260726_0000018_TLG,picked,automatic,0.63,27.2
+20260805_0000415_SHLS,picked,automatic,-1.33,20.3
+20260809_0000400_TLG,picked,automatic,0.55,29.6
+20260812_0000384_TLG,picked,automatic,0.11,46.2
+20260814_0000369_ZHTS,no arrival found,,,
+20260817_0000815_SHLS,picked,automatic,-2.09,29.1
+20260817_0000815_TLG,weak signal,automatic,0.52,6.5
+20260819_0000050_SHLS,picked,automatic,-1.74,31.5
+20260826_0000060_SHLS,picked,automatic,2.02,48.4
+20260826_0000060_TLG,picked,automatic,-0.41,27.6
+20260828_0000307_SHLS,picked,automatic,-2.55,40.4
+20260828_0000314_SHLS,picked,automatic,-0.37,17.7
+20260829_0000305_SHLS,picked,automatic,-0.95,22.1
+20260830_0000197_SHLS,picked,automatic,-0.63,33.4
+20260901_0000259_SHLS,picked,automatic,-1.04,36.6
+20260903_0000199_SHLS,picked,automatic,-1.3,20.3
+20260912_0000101_SHLS,no complete record,,,
+20260912_0000101_TLG,picked,automatic,0.7,33.0
+20260912_0000380_JBGS,picked,automatic,-0.47,20.0
+20260912_0000398_JBGS,picked,automatic,0.57,17.2
+20260916_0000086_TLG,picked,automatic,0.64,15.5
+20260916_0000285_JBGS,picked,automatic,-0.27,29.9
+20260918_0000122_SHLS,picked,automatic,-0.72,39.9
+20260919_0000223_SHLS,picked,automatic,-1.17,31.0
+20260919_0000320_SHLS,picked,automatic,1.04,49.8
+20260928_0000104_JBGS,picked,automatic,-0.38,19.8
+20260928_0000104_ZHTS,picked,automatic,-0.78,16.7
+20260928_0000069_TLG,picked,automatic,0.34,52.7
+20260928_0000126_SHLS,picked,automatic,2.22,66.0
+20260929_0000344_ZHTS,picked,automatic,0.19,18.0
+20261010_0000237_SHLS,picked,automatic,-0.55,34.6
+20261016_0000326_JBGS,picked,automatic,1.1,21.2
+20261024_0000171_SHLS,picked,automatic,1.93,64.6
+20261024_0000463_JBGS,picked,automatic,3.12,20.8
+20261025_0000392_JBGS,no arrival found,,,
+20261025_0000392_ZHTS,weak signal,automatic,-0.37,9.2
+20261102_0000269_TLG,picked,automatic,-0.21,19.9
+20261104_0000227_SHLS,picked,automatic,-1.15,36.5
+20261108_0000191_BTLS,picked,automatic,0.92,47.4
+20261118_0000097_SHLS,picked,automatic,0.15,26.1
+20261120_0000340_JBGS,picked,automatic,1.64,17.7
+20261129_0000337_ZHTS,picked,automatic,1.06,17.7
+20261206_0000165_SHLS,picked,automatic,1.0,35.2
+20261206_0000165_TLG,picked,automatic,0.42,39.0
+20261207_0000223_JBGS,picked,automatic,3.13,20.3
+20261209_0000017_TLG,picked,automatic,0.6,27.7
+20261209_0000342_SHLS,picked,automatic,-0.24,36.1
+20261211_0000392_SHLS,picked,automatic,-0.05,21.4
+20261214_0000235_TLG,weak signal,automatic,1.52,8.7
+20261216_0000351_SHLS,weak signal,corrected,-1.06,8.1
+20261222_0000165_SHLS,picked,automatic,0.1,35.4
+20261222_0000165_TLG,picked,automatic,-0.56,27.8
+20261223_0000336_JBGS,picked,automatic,0.88,44.6
