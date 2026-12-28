@@ -34,6 +34,11 @@ See the full tables for the [STEAD test](results/final_test_main.csv), [QZ test]
 
 ## Try the demo
 
+[Open the live demo](https://ml2-pwave.onrender.com) and choose a record. Use **Share demo** to show the QR code.
+The free service can take about a minute to start after 15 minutes of inactivity.
+
+### Run it locally
+
 On Windows, install Python 3.12 with the Python launcher (`py`). Open PowerShell in the project folder. The saved models and six examples are included. You need no GPU or waveform download.
 
 ```powershell

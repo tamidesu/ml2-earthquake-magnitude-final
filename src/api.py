@@ -54,6 +54,11 @@ def page():
     return FileResponse(PAGE, media_type='text/html')
 
 
+@app.get('/qr.png', include_in_schema=False)
+def demo_qr():
+    return FileResponse(EXAMPLES.with_name('qr.png'), media_type='image/png')
+
+
 @app.get('/health')
 def health(request: Request):
     return {'status': 'ok', 'windows_s': list(request.app.state.service.models)}

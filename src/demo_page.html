@@ -31,6 +31,10 @@
   details { margin-top: 4px; }
   summary { cursor: pointer; font-weight: 600; }
   details form { margin-top: 14px; }
+  .share { margin-top: 12px; }
+  .share a { display: inline-flex; align-items: center; gap: 12px; color: var(--model); font-size: 14px; }
+  .share img { width: 132px; height: 132px; }
+  @media (max-width: 420px) { .share a { flex-direction: column; gap: 4px; } }
 </style>
 </head>
 <body>
@@ -55,6 +59,13 @@
         <label>Magnitude scale <select id="scale"><option value="ml">ML</option><option value="mb">mb</option></select></label>
         <button>Estimate</button>
       </form>
+    </details>
+    <details class="share">
+      <summary>Share demo</summary>
+      <a href="https://ml2-pwave.onrender.com">
+        <img src="/qr.png" alt="Scan to open the demo" width="132" height="132" loading="lazy">
+        ml2-pwave.onrender.com
+      </a>
     </details>
   </section>
 
