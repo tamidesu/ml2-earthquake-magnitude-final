@@ -5,7 +5,7 @@ Machine Learning 2 final project by Berkinbay Abdigappar and Alzhan Temirlan, gr
 We used the first 1, 2 or 3 seconds of a P-wave at one station to estimate earthquake magnitude.
 We trained on STEAD. We tested on stations and earthquakes the models had never seen. We also tested on the QZ network in Kazakhstan.
 
-[Report](report/report.pdf) · [Slides](report/How%20much%20can%20the%20first%203%20seconds%20tell%20us.pdf)
+[Report](report/report.pdf) · [PowerPoint](report/defense.pptx) · [Slides as PDF](report/defense.pdf)
 
 ## What we found
 
