@@ -1,0 +1,6 @@
+*
+!requirements-api.txt
+!src
+!demo
+!results/models/cnn_*_seed0.pt
+**/__pycache__

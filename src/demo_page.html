@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnitude from the first 3 seconds</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --ink: #1c2733; --muted: #5b6875; --line: #d9e0e6; --page: #f5f7f9; --model: #00805f; --window: #d5f2e9; --catalogue: #c2410c; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { margin: 0 0 4px; font-size: 28px; line-height: 1.2; }
+  h2 { margin: 0 0 12px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  section { margin-bottom: 20px; padding: 20px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+  .controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; }
+  label { display: grid; gap: 4px; font-size: 14px; color: var(--muted); }
+  label.check { display: flex; align-items: center; gap: 8px; min-height: 40px; }
+  select, input:not([type=checkbox]), button { min-height: 40px; padding: 6px 10px; border: 1px solid #aab6c1; border-radius: 6px; background: #fff; color: var(--ink); font: inherit; max-width: 100%; }
+  button { border-color: var(--model); background: var(--model); color: #fff; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .55; cursor: default; }
+  :focus-visible { outline: 3px solid #7fb8ff; outline-offset: 2px; }
+  svg { display: block; width: 100%; height: auto; margin-top: 16px; }
+  svg text { font: 13px system-ui, "Segoe UI", sans-serif; fill: var(--muted); }
+  svg .value { font-weight: 600; fill: var(--ink); }
+  #message { color: #a11b1b; font-weight: 600; }
+  #warnings { margin: 12px 0 0; padding-left: 20px; }
+  details { margin-top: 4px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details form { margin-top: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Magnitude from the first 3 seconds</h1>
+  <p class="muted">A small neural network reads the vertical P-wave at one station. It does not know the distance.</p>
+
+  <section>
+    <h2>Recorded earthquakes</h2>
+    <form id="example-form" class="controls">
+      <label>Record <select id="example"></select></label>
+      <label class="check" id="correction-row" hidden><input type="checkbox" id="correction"> Use the local QZ correction</label>
+      <button id="play">Play 3 seconds</button>
+    </form>
+    <p class="muted" style="margin-top:10px">The examples were not used in training. Each is the record with the median error of its magnitude group.</p>
+    <details>
+      <summary>Use your own record</summary>
+      <form id="own-form" class="controls">
+        <label>Text file, one count per line, 100 per second <input type="file" id="file" accept=".csv,.txt" required></label>
+        <label>P arrival, seconds from start <input type="number" id="p-time" min="4" step="0.01" value="4" required></label>
+        <label>Sensitivity, counts per m/s <input type="number" id="sensitivity" min="0" step="any" required></label>
+        <label>Magnitude scale <select id="scale"><option value="ml">ML</option><option value="mb">mb</option></select></label>
+        <button>Estimate</button>
+      </form>
+    </details>
+  </section>
+
+  <section aria-live="polite">
+    <h2 id="title">Signal</h2>
+    <p id="message" hidden></p>
+    <svg id="signal" viewBox="0 0 800 210" role="img" aria-label="Signal around the P arrival"></svg>
+    <svg id="result" viewBox="0 0 800 190" role="img" aria-label="Estimated magnitudes with 90% intervals"></svg>
+    <ul id="warnings"></ul>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const RATE = 100, BEFORE = 4 * RATE, STEP_MS = 1000, SCALE = [2, 7];
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let examples = [], run = 0;
+
+function draw(svg, name, attributes, text) {
+  const element = document.createElementNS('http://www.w3.org/2000/svg', name);
+  for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+  if (text !== undefined) element.textContent = text;
+  svg.append(element);
+}
+
+function resized(id, height) {
+  const svg = $(id), width = svg.parentElement.clientWidth < 600 ? 360 : 800;
+  svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+  svg.replaceChildren();
+  return [svg, width];
+}
+
+function drawSignal(record, seconds) {
+  const [svg, width] = resized('signal', 210), x = second => 10 + (second + 4) * (width - 20) / 8;
+  const part = record.counts.slice(record.p_index - BEFORE, record.p_index + 4 * RATE);
+  const mean = part.slice(0, BEFORE - 50).reduce((sum, value) => sum + value, 0) / (BEFORE - 50);
+  const peak = Math.max(...part.map(value => Math.abs(value - mean))) || 1;
+  if (seconds) draw(svg, 'rect', { x: x(0), y: 22, width: x(seconds) - x(0), height: 156, fill: 'var(--window)' });
+  draw(svg, 'polyline', { points: part.map((value, i) => `${x(i / RATE - 4).toFixed(1)},${(100 - (value - mean) / peak * 74).toFixed(1)}`).join(' '),
+    fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.2 });
+  draw(svg, 'line', { x1: x(0), x2: x(0), y1: 22, y2: 178, stroke: 'var(--catalogue)', 'stroke-width': 2 });
+  draw(svg, 'text', { x: x(0) + 6, y: 16 }, 'P arrives');
+  for (let second = -4; second <= 4; second++)
+    draw(svg, 'text', { x: x(second), y: 198, 'text-anchor': second === -4 ? 'start' : second === 4 ? 'end' : 'middle' }, `${second} s`);
+}
+
+function drawEstimates(estimates, catalogue) {
+  const [svg, width] = resized('result', 190), left = 80, right = width - 100;
+  const x = magnitude => left + (Math.min(Math.max(magnitude, SCALE[0]), SCALE[1]) - SCALE[0]) * (right - left) / (SCALE[1] - SCALE[0]);
+  for (let magnitude = SCALE[0]; magnitude <= SCALE[1]; magnitude++) {
+    draw(svg, 'line', { x1: x(magnitude), x2: x(magnitude), y1: 26, y2: 156, stroke: 'var(--line)' });
+    draw(svg, 'text', { x: x(magnitude), y: 176, 'text-anchor': 'middle' }, `M${magnitude}`);
+  }
+  if (catalogue !== undefined) {
+    draw(svg, 'line', { x1: x(catalogue), x2: x(catalogue), y1: 26, y2: 156, stroke: 'var(--catalogue)', 'stroke-width': 2, 'stroke-dasharray': '6 4' });
+    draw(svg, 'text', { x: x(catalogue), y: 16, 'text-anchor': 'middle' }, `catalogue ${catalogue.toFixed(1)}`);
+  }
+  for (const { seconds, magnitude, low, high } of estimates) {
+    const y = 8 + seconds * 42;
+    draw(svg, 'text', { x: 0, y: y + 4 }, `after ${seconds} s`);
+    draw(svg, 'line', { x1: x(low), x2: x(high), y1: y, y2: y, stroke: 'var(--model)', 'stroke-width': 3, 'stroke-linecap': 'round' });
+    draw(svg, 'circle', { cx: x(magnitude), cy: y, r: 7, fill: 'var(--model)', stroke: '#fff', 'stroke-width': 2 });
+    draw(svg, 'text', { x: right + 18, y: y - 4, class: 'value' }, `M ${magnitude.toFixed(1)}`);
+    draw(svg, 'text', { x: right + 18, y: y + 13 }, `${low.toFixed(1)} to ${high.toFixed(1)}`);
+  }
+}
+
+function problemText(detail) {
+  if (typeof detail === 'string') return detail;
+  return detail.map(problem => `${problem.loc.slice(1).join(' ')}: ${problem.msg}`).join('; ');
+}
+
+async function predict(record, correction) {
+  const response = await fetch('/predict', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ counts: record.counts, sample_rate: RATE, p_index: record.p_index, sensitivity: record.sensitivity,
+      magnitude_type: record.magnitude_type, qz_correction: correction }) });
+  const answer = await response.json();
+  if (!response.ok) throw new Error(problemText(answer.detail));
+  return answer;
+}
+
+function clear(title) {
+  run += 1;
+  $('title').textContent = title;
+  $('signal').replaceChildren();
+  $('message').hidden = true;
+  $('warnings').replaceChildren();
+  $('result').replaceChildren();
+  return run;
+}
+
+async function show(record, title, correction, catalogue) {
+  const current = clear(title);
+  try {
+    const answer = await predict(record, correction);
+    const last = answer.estimates.at(-1).seconds;
+    for (let second = 0; second <= last; second++) {
+      if (current !== run) return;
+      drawSignal(record, second);
+      drawEstimates(answer.estimates.filter(estimate => estimate.seconds <= second), catalogue);
+      if (second < last && !reducedMotion) await new Promise(resolve => setTimeout(resolve, STEP_MS));
+    }
+    $('warnings').replaceChildren(...answer.warnings.map(text => Object.assign(document.createElement('li'), { textContent: text })));
+  } catch (error) {
+    if (current !== run) return;
+    $('message').textContent = `No estimate: ${error.message}`;
+    $('message').hidden = false;
+  }
+}
+
+const scaleName = type => type === 'ml' ? 'ML' : type;
+const chosen = () => examples[$('example').selectedIndex];
+const describe = record => `${record.data}, ${record.station}, ${scaleName(record.magnitude_type)} ${record.magnitude.toFixed(1)}, ${record.distance_km} km away`;
+
+function selectExample() {
+  const local = chosen().data.startsWith('QZ');
+  $('correction-row').hidden = !local;
+  $('correction').checked = local;
+  clear(describe(chosen()));
+  drawSignal(chosen(), 0);
+}
+
+$('example').addEventListener('change', selectExample);
+$('example-form').addEventListener('submit', event => {
+  event.preventDefault();
+  show(chosen(), describe(chosen()), $('correction').checked, chosen().magnitude);
+});
+$('own-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const lines = (await $('file').files[0].text()).split(/\r?\n/).map(line => line.trim()).filter(Boolean);
+  const counts = lines.map(Number);
+  if (counts.some(Number.isNaN)) {
+    clear($('file').files[0].name);
+    $('message').textContent = 'No estimate: the file must contain one number per line';
+    $('message').hidden = false;
+    return;
+  }
+  show({ counts, p_index: Math.round($('p-time').value * RATE), sensitivity: Number($('sensitivity').value), magnitude_type: $('scale').value },
+    $('file').files[0].name, false);
+});
+
+fetch('/examples').then(response => response.json()).then(records => {
+  examples = records;
+  $('example').replaceChildren(...records.map(record => new Option(describe(record))));
+  selectExample();
+});
+</script>
+</body>
+</html>

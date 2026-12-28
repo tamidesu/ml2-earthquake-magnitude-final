@@ -1,0 +1,41 @@
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t magnitude-demo .
+      - run: docker run -d --name demo -p 8000:8000 magnitude-demo
+      - name: Wait until the service is ready
+        run: curl --silent --show-error --fail --retry 20 --retry-delay 2 --retry-all-errors http://localhost:8000/health
+      - name: Ask for one estimate
+        run: |
+          curl --silent --fail http://localhost:8000/examples |
+            jq '.[0] | {counts, sample_rate, p_index, sensitivity, magnitude_type}' > signal.json
+          curl --silent --fail --json @signal.json http://localhost:8000/predict | tee answer.json
+          jq --exit-status '.estimates | length == 3' answer.json
+      - if: failure()
+        run: docker logs demo
