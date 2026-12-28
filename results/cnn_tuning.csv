@@ -1,0 +1,13 @@
+stage,learning_rate,dropout,weight_decay,batch_size,best_epoch,epochs,validation_mae
+learning rate,0.0003,0.2,0.01,128,9,17,0.2969
+learning rate,0.001,0.2,0.01,128,12,20,0.29465
+learning rate,0.003,0.2,0.01,128,16,24,0.29105
+learning rate,0.01,0.2,0.01,128,19,27,0.29138
+regularisation,0.003,0.0,0.0001,128,3,11,0.2905
+regularisation,0.003,0.0,0.01,128,3,11,0.29112
+regularisation,0.003,0.2,0.0001,128,11,19,0.29101
+regularisation,0.003,0.4,0.0001,128,16,24,0.29683
+regularisation,0.003,0.4,0.01,128,10,18,0.29705
+batch size,0.003,0.0,0.0001,64,4,12,0.28913
+batch size,0.003,0.0,0.0001,256,8,16,0.29178
+batch size,0.003,0.0,0.0001,512,11,19,0.29352

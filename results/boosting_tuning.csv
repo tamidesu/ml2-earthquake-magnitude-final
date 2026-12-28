@@ -1,0 +1,13 @@
+loss,learning_rate,max_leaf_nodes,trees,validation_mae
+absolute_error,0.1,15,343,0.2966
+squared_error,0.03,31,363,0.2969
+absolute_error,0.1,31,124,0.2969
+squared_error,0.1,31,135,0.2972
+absolute_error,0.1,7,615,0.2972
+absolute_error,0.03,31,328,0.2972
+absolute_error,0.03,15,774,0.2974
+squared_error,0.03,15,356,0.2978
+squared_error,0.1,7,735,0.298
+absolute_error,0.03,7,798,0.298
+squared_error,0.1,15,168,0.2982
+squared_error,0.03,7,794,0.2985

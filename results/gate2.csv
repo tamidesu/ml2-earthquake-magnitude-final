@@ -1,0 +1,7 @@
+seconds,records,mae_difference,low,high,cnn_better
+1,all,-0.002781,-0.005547,-6.2e-05,True
+1,without IU.SNZO,-0.000944,-0.003843,0.002096,False
+2,all,-0.005231,-0.008113,-0.002317,True
+2,without IU.SNZO,-0.001982,-0.00478,0.000902,False
+3,all,-0.007126,-0.010176,-0.00417,True
+3,without IU.SNZO,-0.003584,-0.006633,-0.000558,True
