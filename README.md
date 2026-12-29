@@ -1,11 +1,13 @@
-# How much can the first 3 seconds tell us?
+# Causal Neural Network for Early Earthquake Magnitude Forecasting from the First Seconds of the P-wave, with Calibrated Uncertainty and Cost-Based Alert Timing
+
+**How much can the first 3 seconds tell us?**
 
 Machine Learning 2 final project by Berkinbay Abdigappar and Alzhan Temirlan, group IT2-2307.
 
 We used the first 1, 2 or 3 seconds of a P-wave at one station to estimate earthquake magnitude.
 We trained on STEAD. We tested on stations and earthquakes the models had never seen. We also tested on the QZ network in Kazakhstan.
 
-[Report](report/report.pdf) · [PowerPoint](report/defense.pptx) · [Slides as PDF](report/defense.pdf)
+[Report](../report/report.pdf) · [PowerPoint](../report/defense.pptx) · [Slides as PDF](../report/defense.pdf)
 
 ## What we found
 
@@ -21,6 +23,9 @@ The table shows the mean absolute error (MAE) after 3 seconds. A smaller number 
 - On STEAD, the CNN and B2 gave almost the same result. The CNN error fell from 0.282 at 1 second to 0.262 at 2 seconds. At 3 seconds it was 0.260.
 - On QZ, all four models gave low values on average. We used 125 records from before 2025 to find a correction. On the 89 later records, it cut the CNN error from 0.318 to 0.237.
 - The CNN often gave low values for large earthquakes. Its 90% range covered only 27% of the 19 STEAD test records with magnitude 5 or more.
+- We tested a rule that decides after each second to give an alert for magnitude 4.5 or more, or to wait. Its average cost was 0.0178 per STEAD test record. Always deciding at 2 seconds cost 0.0180, and at 3 seconds 0.0197. The gain over 2 seconds is not proven. The costs are examples, not measurements.
+
+"Causal" means that an estimate after 1, 2 or 3 seconds uses no later samples.
 
 **This demo is for study only.** The report explains why it cannot be used for earthquake warnings.
 
@@ -30,7 +35,7 @@ The notebooks include the plots and tables. You can read them without downloadin
 
 [Data and split](notebooks/01_data.ipynb) · [Simple models](notebooks/02_baselines.ipynb) · [CNN](notebooks/03_cnn.ipynb) · [Final test](notebooks/04_final_evaluation.ipynb) · [Extra tests](notebooks/05_experiments.ipynb)
 
-See the full tables for the [STEAD test](results/final_test_main.csv), [QZ test](results/final_qz_mb_main.csv) and [QZ correction](results/qz_adaptation.csv).
+See the full tables for the [STEAD test](results/final_test_main.csv), [QZ test](results/final_qz_mb_main.csv), [QZ correction](results/qz_adaptation.csv) and [alert timing](results/alert_timing_final.csv).
 
 ## Try the demo
 
@@ -114,7 +119,7 @@ The first commands train the models and compare them on validation data. The `re
 
 ### 4. Run the extra tests
 
-These commands check the inputs, the P-wave time, the QZ correction and other models. They also rebuild the demo and run the notebooks in your new folder.
+These commands check the inputs, the P-wave time, the QZ correction, other models and the alert timing. They also rebuild the demo and run the notebooks in your new folder.
 
 ```powershell
 & $mlPython src/ablation.py
@@ -134,6 +139,8 @@ These commands check the inputs, the P-wave time, the QZ correction and other mo
 & $mlPython src/learning_curve.py compare
 & $mlPython src/learning_curve.py finer
 & $mlPython src/prediction_intervals.py
+& $mlPython src/alert_timing.py validation
+& $mlPython src/alert_timing.py final
 & $mlPython src/prepare_demo.py
 & $mlPython -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=600 notebooks/*.ipynb
 & $mlPython -m pytest -q
